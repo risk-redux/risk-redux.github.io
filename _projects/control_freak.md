@@ -2,7 +2,7 @@
 layout: post
 title: "control_freak (v5)"
 app_url: "https://controlfreak.risk-redux.io"
-thumbnail: /images/control_freak.png
+thumbnail: control_freak.png
 icon: "fas fa-gamepad"
 tags:
 ---
