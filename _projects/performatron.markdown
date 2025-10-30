@@ -2,7 +2,7 @@
 layout: post
 title:  "performatron"
 app_url: "https://performatron.risk-redux.io"
-thumbnail: /images/performatron.png
+thumbnail: performatron.png
 icon: "fas fa-robot"
 tags:
 ---
